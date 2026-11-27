@@ -53,7 +53,7 @@ export const compileWhatsAppOrder = ({
   message += `📦 *ORDER ITEMS:*\n`;
   cart.forEach((item, index) => {
     const itemTotal = (item.price * item.quantity).toLocaleString();
-    message += `${index + 1}. *${item.name}* x${item.quantity} — ${currency}${itemTotal}\n`;
+    message += `${index + 1}. *${item.name}* x${item.quantity} - ${currency}${itemTotal}\n`;
     
     if (item.selectedOption) {
       message += `   ↳ Choice: ${item.selectedOption}\n`;

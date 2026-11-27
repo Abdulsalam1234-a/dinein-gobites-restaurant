@@ -303,7 +303,7 @@ export const CartDrawer = ({
                     </button>
                   </div>
                   <p className="text-[11px] text-slate-300 leading-tight">
-                    Guests can also proceed below directly — account creation is completely optional.
+                    Guests can also proceed below directly - account creation is completely optional.
                   </p>
                 </div>
               )}

@@ -9,7 +9,7 @@ export const FAQ_DATA = [
   },
   {
     question: "How does the 'Place Order on WhatsApp' button work?",
-    answer: "When you compile your items into the cart and click 'Place Order', our system automatically formats your entire selection—including your Table Number (if dining in) or Delivery/Pickup Address (if ordering Go Bites), item quantities, prices, and cooking notes—into a structured WhatsApp message and opens your WhatsApp directly so our team can confirm and start preparing your meal instantly."
+    answer: "When you compile your items into the cart and click 'Place Order', our system automatically formats your entire selection (including your Table Number if dining in or Delivery/Pickup Address if ordering Go Bites, item quantities, prices, and cooking notes) into a structured WhatsApp message and opens your WhatsApp directly so our team can confirm and start preparing your meal instantly."
   },
   {
     question: "How quickly are Go Bites express orders ready?",

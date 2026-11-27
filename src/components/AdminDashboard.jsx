@@ -1382,7 +1382,7 @@ export const AdminDashboard = ({
                   {authMode === 'forgot' && 'Reset Account Password'}
                 </h3>
                 <p className="text-xs text-slate-400 mt-1">
-                  ROMEE Go-Bite Eatery — <span className="italic text-slate-300">...serving the difference</span>
+                  ROMEE Go-Bite Eatery - <span className="italic text-slate-300">...serving the difference</span>
                 </p>
                 <div className="inline-flex items-center gap-1.5 text-[10px] text-emerald-400 font-semibold mt-2 px-2.5 py-0.5 rounded-full bg-emerald-950/80 border border-emerald-800">
                   <ShieldCheck className="w-3 h-3" />
@@ -3290,7 +3290,7 @@ export const AdminDashboard = ({
 
                           <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-petrol-800">
                             <span className="text-[11px] text-slate-400">
-                              {isCloudReady ? '✓ Connection active — auto-syncing in background' : 'Free tier: 1 GB storage & 50,000 reads/day'}
+                              {isCloudReady ? '✓ Connection active - auto-syncing in background' : 'Free tier: 1 GB storage & 50,000 reads/day'}
                             </span>
 
                             <button

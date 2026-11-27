@@ -81,7 +81,7 @@ export const ChatbotWidget = ({
     // 3. Fish
     if (q.includes('fish') || q.includes('catfish') || q.includes('panla') || q.includes('pepper soup')) {
       return {
-        text: "Our fish specialties are customer favorites in the Dine-In Lounge! 🐟\n\n1. **Whole Charcoal-Grilled Catfish (₦8,500)** — Roasted live with habanero spices & dodo.\n2. **Point & Kill Catfish Pepper Soup (₦6,500)** — Aromatic herbal broth with scent leaves.\n3. **Crispy Peppered Panla Fish (₦3,200)** — Flash-fried hake fish in fiery sweet pepper sauce.\n4. **Smoked Panla in Village Stew (₦3,400)**.",
+        text: "Our fish specialties are customer favorites in the Dine-In Lounge! 🐟\n\n1. **Whole Charcoal-Grilled Catfish (₦8,500)** - Roasted live with habanero spices & dodo.\n2. **Point & Kill Catfish Pepper Soup (₦6,500)** - Aromatic herbal broth with scent leaves.\n3. **Crispy Peppered Panla Fish (₦3,200)** - Flash-fried hake fish in fiery sweet pepper sauce.\n4. **Smoked Panla in Village Stew (₦3,400)**.",
         actions: [{ label: 'Order Fish (Dine-In)', handler: () => setActiveMode('dinein') }]
       };
     }

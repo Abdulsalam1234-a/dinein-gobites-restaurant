@@ -9,7 +9,7 @@ export const SEASONAL_THEMES = {
     icon: '✨',
     headerBg: 'from-petrol-950 via-petrol-900 to-petrol-800',
     bannerBg: 'bg-petrol-950 text-mustard border-b border-mustard/30',
-    bannerText: '✨ Welcome to ROMEE Go-Bite Eatery — Authentic Swallows & Rapid Express Feasts!',
+    bannerText: '✨ Welcome to ROMEE Go-Bite Eatery - Authentic Swallows & Rapid Express Feasts!',
     accentColor: '#C9A84C', // Mustard Gold
     primaryColor: '#1B4332',
     accentBadge: 'bg-mustard/20 text-mustard border-mustard/30',
@@ -79,7 +79,7 @@ export const SEASONAL_THEMES = {
     icon: '🇳🇬',
     headerBg: 'from-[#004D25] via-[#008751] to-[#045C33]',
     bannerBg: 'bg-[#00381B] text-[#FEF08A] border-b border-[#FEF08A]/40',
-    bannerText: '🇳🇬 Happy Celebrations! 100% Proudly Naija — Fresh Pounded Yam, Hot Amala & Party Jollof! 🍲',
+    bannerText: '🇳🇬 Happy Celebrations! 100% Proudly Naija - Fresh Pounded Yam, Hot Amala & Party Jollof! 🍲',
     accentColor: '#22C55E',
     primaryColor: '#008751',
     accentBadge: 'bg-green-500/20 text-yellow-300 border-yellow-300/40',
