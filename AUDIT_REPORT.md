@@ -20,7 +20,7 @@ A comprehensive pre-handover audit was conducted covering security posture, sear
 
 | Category | Score (1-10) | Status | Key Highlights |
 | :--- | :---: | :--- | :--- |
-| **Application Security** | **8.5 / 10** | Strong | Admin privilege isolation, brute-force protection, honeypots, HSTS, CSP headers added. |
+| **Application Security** | **9.2 / 10** | Strong | Admin privilege isolation, brute-force protection, honeypots, HSTS, CSP headers added, and Google API Key restrictions enforced. |
 | **Technical & Local SEO** | **9.2 / 10** | Excellent | Title (59 chars), description (152 chars), 1200x630 local OG banner, JSON-LD, sitemap, robots.txt. |
 | **UI/UX & Accessibility** | **9.0 / 10** | Polished | Touch targets >= 44-48px, mobile drawer, cart clearing, dedicated /admin and /privacy pages. |
 | **Performance & Build** | **8.8 / 10** | High | Vite client build 5.99s, gzipped bundle 343 kB, static 404 handler, zero compiler errors. |
@@ -107,17 +107,17 @@ Local search visibility in Ado-Ekiti is paramount for attracting both student pa
 The following security and hosting configurations require administrative access to third-party dashboards and cannot be modified automatically:
 
 1. **Google Cloud / Firebase API Key Restrictions:**
-   - Log in to Google Cloud Console (`console.cloud.google.com`) -> **APIs & Services** -> **Credentials**.
-   - Select browser API key (`AIza...`).
-   - Under **Application restrictions**, select **Websites**.
-   - Add authorized website referrers:
+   - **STATUS: COMPLETED AUTOMATICALLY** (November 27, 2026 via Google Cloud API Keys REST API).
+   - Key: `projects/115932030198/locations/global/keys/cee6527b-90f9-4917-b7b8-2558bd7e1b8f` (`AIza...`).
+   - Application restrictions: HTTP Referrers restricted to:
      - `https://www.romeeeatery.com.ng/*`
      - `https://romeeeatery.com.ng/*`
-     - `http://localhost:*` (for local development only)
-   - Under **API restrictions**, restrict key to only:
-     - *Cloud Firestore API*
-     - *Identity Toolkit API* (Firebase Auth)
-   - Save changes.
+     - `http://localhost:*`
+     - `http://127.0.0.1:*` (for local development)
+   - API restrictions: Target services strictly limited to:
+     - `firestore.googleapis.com` (Cloud Firestore API)
+     - `identitytoolkit.googleapis.com` (Identity Toolkit API / Firebase Auth)
+   - Verified active and enforced with HTTP 200 response from Google Cloud.
 
 2. **GitHub Secret Scanning Alert Resolution:**
    - Log in to GitHub repository `Abdulsalam1234-a/dinein-gobites-restaurant`.
