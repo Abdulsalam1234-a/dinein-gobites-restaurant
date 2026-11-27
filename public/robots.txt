@@ -1,9 +1,8 @@
-# ROMEE Go-Bite Eatery - Robots.txt
-# Allow search engines to crawl all public pages
-
+# robots.txt for ROMEE Go-Bite Eatery (https://www.romeeeatery.com.ng)
 User-agent: *
 Allow: /
 Disallow: /admin
+Disallow: /admin/
+Disallow: /*?*query=
 
-# Sitemap link for Google Search Console and Bing Webmaster
-Sitemap: https://romeegobite.com/sitemap.xml
+Sitemap: https://www.romeeeatery.com.ng/sitemap.xml

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 - Page Not Found | ROMEE Go-Bite Eatery</title>
+    <meta name="robots" content="noindex, follow" />
+    <link rel="icon" type="image/jpeg" href="/images/romee-logo.jpg" />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background-color: #0B2518;
+        color: #F4F6F9;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 24px;
+        text-align: center;
+      }
+      .card {
+        max-width: 520px;
+        background: rgba(27, 67, 50, 0.6);
+        border: 1px solid rgba(201, 168, 76, 0.4);
+        border-radius: 20px;
+        padding: 40px 24px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+      }
+      .logo {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        border: 2px solid #C9A84C;
+        margin-bottom: 20px;
+      }
+      .code {
+        font-size: 72px;
+        font-weight: 800;
+        color: #C9A84C;
+        line-height: 1;
+        margin-bottom: 12px;
+      }
+      h1 {
+        font-size: 22px;
+        margin-bottom: 12px;
+        color: #FFFFFF;
+      }
+      p {
+        font-size: 14px;
+        color: #CBD5E1;
+        line-height: 1.5;
+        margin-bottom: 28px;
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .btn {
+        display: inline-block;
+        padding: 12px 24px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 14px;
+        text-decoration: none;
+        transition: transform 0.2s, background 0.2s;
+      }
+      .btn-primary {
+        background: #C9A84C;
+        color: #0B2518;
+      }
+      .btn-primary:hover {
+        background: #DFBE62;
+        transform: translateY(-2px);
+      }
+      .btn-secondary {
+        background: transparent;
+        color: #C9A84C;
+        border: 1px solid #C9A84C;
+      }
+      .btn-secondary:hover {
+        background: rgba(201, 168, 76, 0.15);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <img src="/images/romee-logo.jpg" alt="ROMEE Go-Bite Eatery" class="logo" />
+      <div class="code">404</div>
+      <h1>Plate Not Found</h1>
+      <p>The page or dish you are looking for has been moved or does not exist. Let us guide you back to our delicious menu.</p>
+      <div class="actions">
+        <a href="/" class="btn btn-primary">Return Home</a>
+        <a href="/menu" class="btn btn-secondary">Explore Menu</a>
+        <a href="/contact-us" class="btn btn-secondary">Contact Us</a>
+      </div>
+    </div>
+  </body>
+</html>
