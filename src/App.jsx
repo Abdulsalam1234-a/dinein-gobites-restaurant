@@ -24,6 +24,8 @@ import { OutletsPage } from './pages/OutletsPage';
 import { FAQPage } from './pages/FAQPage';
 import { ContactPage } from './pages/ContactPage';
 import { AdminPage } from './pages/AdminPage';
+import { PrivacyPage } from './pages/PrivacyPage';
+import { NotFoundPage } from './pages/NotFoundPage';
 
 // Data & Storage
 import { 
@@ -566,8 +568,14 @@ export default function App() {
               } 
             />
 
-            {/* Fallback to Home */}
-            <Route path="*" element={<Navigate to="/" replace />} />
+            {/* Nigeria Data Protection Act (NDPA 2023) Privacy Policy */}
+            <Route 
+              path="/privacy" 
+              element={<PrivacyPage />} 
+            />
+
+            {/* Custom 404 Not Found Page */}
+            <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </main>
 

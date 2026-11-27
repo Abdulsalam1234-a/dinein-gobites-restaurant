@@ -38,20 +38,32 @@ export const ContactPage = ({ settings = {} }) => {
     email: '',
     inquiryType: 'general',
     message: '',
+    website_hp: '', // Anti-spam honeypot
   });
   const [submitted, setSubmitted] = useState(false);
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    // Anti-spam honeypot check: automated bots fill hidden fields
+    if (form.website_hp) {
+      setSubmitted(true);
+      return;
+    }
     if (!form.name || !form.message) return;
+
+    // Sanitize user inputs
+    const cleanName = form.name.replace(/[<>]/g, '').trim();
+    const cleanCustomerPhone = form.phone.replace(/[^\d+ ()-]/g, '').trim();
+    const cleanEmail = form.email.replace(/[<>]/g, '').trim();
+    const cleanMsg = form.message.replace(/[<>]/g, '').trim();
 
     // Compile inquiry message for WhatsApp
     const text = `*New Customer Inquiry - ROMEE Eatery Web*\n` +
-      `• *Name:* ${form.name}\n` +
-      `• *Phone:* ${form.phone || 'N/A'}\n` +
-      `• *Email:* ${form.email || 'N/A'}\n` +
+      `• *Name:* ${cleanName}\n` +
+      `• *Phone:* ${cleanCustomerPhone || 'N/A'}\n` +
+      `• *Email:* ${cleanEmail || 'N/A'}\n` +
       `• *Type:* ${form.inquiryType.toUpperCase()}\n` +
-      `• *Message:* ${form.message}`;
+      `• *Message:* ${cleanMsg}`;
 
     const targetUrl = `${directWhatsAppBase}?text=${encodeURIComponent(text)}`;
     window.open(targetUrl, '_blank', 'noopener,noreferrer');
@@ -184,7 +196,7 @@ export const ContactPage = ({ settings = {} }) => {
                 <span>Our Service Commitment</span>
               </div>
               <p className="text-xs text-slate-300 leading-relaxed">
-                All food orders received via WhatsApp or Web are verified and dispatched under 3–5 minutes at our express counter.
+                All food orders received via WhatsApp or Web are verified and dispatched under 3-5 minutes at our express counter.
               </p>
             </div>
 
@@ -218,6 +230,20 @@ export const ContactPage = ({ settings = {} }) => {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-4 text-xs">
+                
+                {/* Anti-Spam Honeypot Field */}
+                <div className="hidden" aria-hidden="true" style={{ display: 'none' }}>
+                  <label htmlFor="website_hp">Leave this field blank</label>
+                  <input
+                    type="text"
+                    id="website_hp"
+                    name="website_hp"
+                    value={form.website_hp}
+                    onChange={(e) => setForm({ ...form, website_hp: e.target.value })}
+                    tabIndex={-1}
+                    autoComplete="off"
+                  />
+                </div>
                 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
@@ -304,7 +330,7 @@ export const ContactPage = ({ settings = {} }) => {
                 </button>
 
                 <p className="text-[11px] text-slate-400 text-center">
-                  We reply immediately during business hours (8:00 AM – 10:30 PM daily).
+                  We reply immediately during business hours (8:00 AM - 10:30 PM daily).
                 </p>
 
               </form>

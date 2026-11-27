@@ -153,6 +153,7 @@ export const Footer = ({ onOpenAdmin, settings = {} }) => {
             <ul className="space-y-2 text-slate-400 text-xs">
               <li><Link to="/faqs" className="hover:text-white transition-colors">Frequently Asked Questions</Link></li>
               <li><Link to="/contact-us" className="hover:text-white transition-colors">Customer Care & Feedback</Link></li>
+              <li><Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy (NDPA 2023)</Link></li>
               <li><a href={directWhatsAppUrl} target="_blank" rel="noopener noreferrer" className="text-emerald-400 font-bold flex items-center gap-1.5"><MessageCircle className="w-3.5 h-3.5" /> {whatsappNumber}</a></li>
               <li className="text-slate-400">{dineInTitle}</li>
               <li className="text-slate-400">{goBitesTitle}</li>
@@ -171,7 +172,7 @@ export const Footer = ({ onOpenAdmin, settings = {} }) => {
                 <div key={i} className="w-16 h-16 rounded-xl overflow-hidden border border-slate-700 shadow-sm group">
                   <img
                     src={photo}
-                    alt="Instagram food"
+                    alt="Authentic Nigerian dish served at ROMEE Go-Bite Eatery"
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                   />
                 </div>
@@ -184,9 +185,13 @@ export const Footer = ({ onOpenAdmin, settings = {} }) => {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
           <p>© {new Date().getFullYear()} ROMEE Go-Bite Eatery. All rights reserved.</p>
-          <p>
-            Authentic taste, rapid service, and uncompromised culinary hygiene
-          </p>
+          <div className="flex items-center gap-3">
+            <Link to="/privacy" className="hover:text-slate-300 transition-colors underline">
+              Privacy Policy (NDPA 2023)
+            </Link>
+            <span>•</span>
+            <span>Authentic taste, rapid service, and uncompromised culinary hygiene</span>
+          </div>
         </div>
 
       </div>
